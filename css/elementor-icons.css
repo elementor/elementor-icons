@@ -2103,6 +2103,14 @@
   content: "\ea05";
 }
 
+.eicon-lock-thin:before {
+  content: "\ea06";
+}
+
+.eicon-widgets-fill:before {
+  content: "\ea07";
+}
+
 .eicon-eye:before {
   content: "\e8ac";
 }
