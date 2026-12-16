@@ -2111,6 +2111,10 @@
   content: "\ea07";
 }
 
+.eicon-icon-button:before {
+  content: "\ea08";
+}
+
 .eicon-eye:before {
   content: "\e8ac";
 }
